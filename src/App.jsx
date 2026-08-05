@@ -18,7 +18,7 @@ function App() {
       <Experience />
       <Certifications />
       <Contact />
-      <footer />
+      <Footer />
     </div>
   )
 }
