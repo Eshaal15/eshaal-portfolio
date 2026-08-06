@@ -1,109 +1,165 @@
-import { motion } from "framer-motion";
-
 function Skills() {
+
   const skillGroups = [
     {
-      title: "Artificial Intelligence",
+      title: "Artificial Intelligence & Machine Learning",
+      icon: "🧠",
       skills: [
-        "Artificial Intelligence",
         "Machine Learning",
         "Deep Learning",
-        "Anomaly Detection",
+        "Data Analysis",
         "Predictive Analytics",
+        "Anomaly Detection",
+        "Model Deployment",
+        "Scikit-Learn",
       ],
     },
+
+
     {
-      title: "AIOps & MLOps",
+      title: "AIOps & Observability",
+      icon: "⚙️",
       skills: [
         "AIOps",
         "MLOps",
-        "Machine Learning Pipelines",
-        "Model Deployment",
-        "Automation",
+        "Prometheus",
+        "Grafana",
+        "ELK Stack",
+        "Elasticsearch",
+        "Splunk",
+        "Moogsoft",
+        "BigPanda",
       ],
     },
+
+
     {
       title: "Cloud & DevOps",
+      icon: "☁️",
       skills: [
         "AWS",
         "Google Cloud Platform",
         "Kubernetes",
+        "OpenShift",
         "Docker",
-        "Linux",
+        "Ansible",
         "CI/CD",
+        "Jenkins",
+        "GitHub Actions",
+        "Git",
       ],
     },
+
+
     {
-      title: "Monitoring & Observability",
+      title: "Programming & Systems",
+      icon: "💻",
       skills: [
-        "Prometheus",
-        "Grafana",
-        "Elastic Stack (ELK)",
-        "Elasticsearch",
-        "Splunk",
+        "Python",
+        "Bash",
+        "SQL",
+        "Linux",
+        "RHEL",
+        "Windows Server",
+        "Virtualization",
+        "SSH/SCP/SFTP",
+      ],
+    },
+
+
+    {
+      title: "Security & Compliance",
+      icon: "🔐",
+      skills: [
+        "Ethical Hacking",
+        "Vulnerability Assessment",
+        "ISO 27001",
+        "ISO 27017",
+        "ISO 27018",
+        "NIST 800-82",
+        "CIS Controls",
+        "SELinux",
       ],
     },
   ];
 
+
   return (
-    <motion.section
-      id="skills"
-      className="py-20 px-6"
-      initial={{ opacity: 0 }}
-      whileInView={{ opacity: 1 }}
-      viewport={{ once: true }}
-      transition={{ duration: 0.8 }}
-    >
+    <section id="skills" className="py-20 px-6 bg-slate-950">
+
       <div className="max-w-6xl mx-auto">
 
-        <h2 className="text-4xl font-bold text-cyan-400 mb-10 text-center">
-          Skills
+        <h2 className="text-4xl font-bold text-cyan-400 text-center mb-12">
+          Technical Skills
         </h2>
+
 
         <div className="grid md:grid-cols-2 gap-8">
 
-          {skillGroups.map((group, index) => (
-            <motion.div
+          {skillGroups.map((group) => (
+
+            <div
               key={group.title}
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{
-                duration: 0.6,
-                delay: index * 0.15,
-              }}
-              whileHover={{
-                scale: 1.03,
-                borderColor: "#22d3ee",
-              }}
-              className="bg-slate-900 p-6 rounded-xl border border-slate-700 shadow-lg"
+              className="
+              bg-slate-900
+              p-8
+              rounded-2xl
+              border
+              border-slate-700
+              hover:border-cyan-400
+              transition
+              "
             >
 
-              <h3 className="text-2xl font-semibold text-white mb-4">
-                {group.title}
-              </h3>
+              <div className="flex items-center gap-4 mb-6">
+
+                <span className="text-4xl">
+                  {group.icon}
+                </span>
+
+                <h3 className="text-xl font-semibold text-white">
+                  {group.title}
+                </h3>
+
+              </div>
+
 
               <div className="flex flex-wrap gap-3">
 
                 {group.skills.map((skill) => (
+
                   <span
                     key={skill}
-                    className="px-4 py-2 bg-cyan-500/10 text-cyan-300 rounded-full border border-cyan-400/30 hover:bg-cyan-500 hover:text-black transition duration-300"
+                    className="
+                    px-4
+                    py-2
+                    rounded-full
+                    bg-cyan-500/10
+                    text-cyan-300
+                    border
+                    border-cyan-400/30
+                    hover:bg-cyan-500
+                    hover:text-black
+                    transition
+                    "
                   >
                     {skill}
                   </span>
+
                 ))}
 
               </div>
 
-            </motion.div>
+            </div>
+
           ))}
 
         </div>
 
       </div>
-    </motion.section>
-  );
+
+    </section>
+  )
 }
 
-export default Skills;
+export default Skills

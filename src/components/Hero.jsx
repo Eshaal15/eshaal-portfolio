@@ -1,47 +1,82 @@
 import { motion } from "framer-motion";
+import profile from "../assets/profile.jpg";
 
 function Hero() {
   return (
-    <motion.section
-      className="min-h-screen flex items-center justify-center px-6"
-      initial={{ opacity: 0, y: 40 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.8 }}
-    >
-      <div className="text-center">
+    <section className="min-h-screen flex items-center justify-center px-6 bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
 
-        <h1 className="text-5xl md:text-7xl font-bold text-white">
-          Eshaal Khan
-        </h1>
+      <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
 
-        <h2 className="mt-4 text-3xl text-cyan-400">
-          AI & AIOps Engineer
-        </h2>
+        {/* Left Side */}
 
-        <p className="mt-6 text-lg text-gray-300">
-          Artificial Intelligence • Machine Learning • MLOps • Cloud Computing
-        </p>
+        <motion.div
+          initial={{ opacity: 0, x: -80 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.8 }}
+        >
 
-        <div className="mt-8 flex justify-center gap-4">
-          <a
-  href="#projects"
-  className="px-6 py-3 bg-cyan-500 text-black rounded-lg hover:bg-cyan-400 hover:scale-105 transition duration-300 inline-block"
->
-  View Projects
-</a>
+          <p className="text-cyan-400 text-lg mb-3">
+            Hello, I'm
+          </p>
 
-          <a
-  href="https://github.com/Eshaal15"
-  target="_blank"
-  rel="noopener noreferrer"
-  className="px-6 py-3 border border-cyan-400 text-cyan-300 rounded-lg hover:bg-cyan-500 hover:text-black hover:scale-105 transition duration-300 inline-block"
->
-  GitHub
-</a>
-        </div>
+          <h1 className="text-6xl font-bold text-white">
+            Eshaal Khan
+          </h1>
+
+          <h2 className="text-3xl mt-5 text-cyan-400">
+            AI & AIOps Engineer
+          </h2>
+
+          <p className="mt-8 text-gray-300 leading-8 text-lg">
+            I build AI-powered cloud monitoring systems,
+            machine learning solutions, intelligent automation,
+            and scalable cloud-native applications.
+          </p>
+
+          <div className="flex flex-wrap gap-4 mt-10">
+
+            <a
+              href="https://github.com/Eshaal15"
+              target="_blank"
+              rel="noreferrer"
+              className="bg-cyan-500 hover:bg-cyan-400 text-black px-7 py-3 rounded-lg font-semibold transition"
+            >
+              GitHub
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/eshaalkhan-ai"
+              target="_blank"
+              rel="noreferrer"
+              className="border border-cyan-400 hover:bg-cyan-500 hover:text-black px-7 py-3 rounded-lg transition"
+            >
+              LinkedIn
+            </a>
+
+          </div>
+
+        </motion.div>
+
+        {/* Right Side */}
+
+        <motion.div
+          initial={{ opacity: 0, x: 80 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.8 }}
+          className="flex justify-center"
+        >
+
+          <img
+            src={profile}
+            alt="Eshaal Khan"
+            className="w-80 h-80 rounded-full object-cover object-[center_20%] border-4 border-cyan-400 shadow-2xl shadow-cyan-500/30"
+          />
+
+        </motion.div>
 
       </div>
-    </motion.section>
+
+    </section>
   );
 }
 
