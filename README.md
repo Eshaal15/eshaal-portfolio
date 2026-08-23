@@ -1,16 +1,87 @@
-# React + Vite
+# Eshaal Khan — AI & AIOps Engineer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio website showcasing my experience, projects, technical skills, education, and work in Artificial Intelligence, AIOps, Machine Learning, Cloud Computing, DevOps, and Observability.
 
-Currently, two official plugins are available:
+## 🌐 Live Portfolio
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+https://eshaal-portfolio-eta.vercel.app/
 
-## React Compiler
+## 👩‍💻 About
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+I am an AI & AIOps Engineer focused on building intelligent systems that combine Artificial Intelligence, Machine Learning, cloud infrastructure, and automation to improve monitoring, reliability, and operational efficiency.
 
-## Expanding the ESLint configuration
+My work includes machine learning solutions for infrastructure monitoring, anomaly detection, time-series prediction, incident-risk analysis, and automated remediation workflows.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Featured Project
+
+### Intelligent AIOps Monitoring System
+
+An AI-driven infrastructure monitoring system combining:
+
+- Isolation Forest anomaly detection
+- LSTM time-series prediction
+- Incident risk scoring
+- Prometheus monitoring
+- Grafana dashboards
+- ELK Stack logging
+- Docker
+- Kubernetes
+- Automated remediation decisions
+- DRY_RUN remediation mode
+
+Repository:
+
+https://github.com/Eshaal15/aiops-monitoring-system
+
+## 🛠️ Technologies
+
+- Python
+- Machine Learning
+- TensorFlow / Keras
+- Scikit-learn
+- Pandas
+- NumPy
+- Docker
+- Kubernetes
+- AWS
+- Prometheus
+- Grafana
+- Elasticsearch
+- Logstash
+- Kibana
+- Git
+- Linux
+
+## 💼 Experience
+
+**Artificial Intelligence Operations**  
+Al-Nafi E-Learning Pvt. Ltd.  
+July 2024 – July 2025 · Remote
+
+Worked across AI-driven monitoring, machine learning, AIOps platforms, observability, incident management, predictive analytics, automation, and cloud-native operations.
+
+## 🎓 Education
+
+**Diploma in Artificial Intelligence Operations (AIOps)**  
+Al Nafi International College  
+EduQual Level 6
+
+Additional academic qualifications include IGCSE, IAS Chemistry, and IAS Biology.
+
+## 🧰 Built With
+
+- React
+- Vite
+- Tailwind CSS
+- Framer Motion
+- JavaScript
+
+## 📬 Contact
+
+- LinkedIn: https://www.linkedin.com/in/eshaalkhan-ai
+- GitHub: https://github.com/Eshaal15
+- Email: eshaalkhanto@gmail.com
+
+---
+
+© 2026 Eshaal Khan
