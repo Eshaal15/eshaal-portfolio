@@ -1,5 +1,4 @@
 function Skills() {
-
   const skillGroups = [
     {
       title: "Artificial Intelligence & Machine Learning",
@@ -10,11 +9,13 @@ function Skills() {
         "Data Analysis",
         "Predictive Analytics",
         "Anomaly Detection",
-        "Model Deployment",
+        "Time-Series Prediction",
         "Scikit-Learn",
+        "TensorFlow",
+        "Keras",
+        "ONNX Runtime",
       ],
     },
-
 
     {
       title: "AIOps & Observability",
@@ -22,34 +23,30 @@ function Skills() {
       skills: [
         "AIOps",
         "MLOps",
+        "Infrastructure Monitoring",
+        "Incident Risk Analysis",
         "Prometheus",
         "Grafana",
         "ELK Stack",
         "Elasticsearch",
-        "Splunk",
-        "Moogsoft",
-        "BigPanda",
+        "Logstash",
+        "Kibana",
       ],
     },
-
 
     {
       title: "Cloud & DevOps",
       icon: "☁️",
       skills: [
-        "AWS",
-        "Google Cloud Platform",
-        "Kubernetes",
-        "OpenShift",
         "Docker",
-        "Ansible",
-        "CI/CD",
-        "Jenkins",
-        "GitHub Actions",
+        "Docker Compose",
+        "Kubernetes",
         "Git",
+        "GitHub",
+        "CI/CD",
+        "Cloud Infrastructure",
       ],
     },
-
 
     {
       title: "Programming & Systems",
@@ -59,30 +56,27 @@ function Skills() {
         "Bash",
         "SQL",
         "Linux",
-        "RHEL",
-        "Windows Server",
-        "Virtualization",
-        "SSH/SCP/SFTP",
+        "Windows",
+        "REST APIs",
+        "Automation",
       ],
     },
 
-
     {
-      title: "Security & Compliance",
+      title: "Security & Infrastructure",
       icon: "🔐",
       skills: [
-        "Ethical Hacking",
+        "Infrastructure Security",
         "Vulnerability Assessment",
+        "Security Monitoring",
         "ISO 27001",
         "ISO 27017",
         "ISO 27018",
-        "NIST 800-82",
+        "NIST",
         "CIS Controls",
-        "SELinux",
       ],
     },
   ];
-
 
   return (
     <section id="skills" className="py-20 px-6 bg-slate-950">
@@ -93,7 +87,6 @@ function Skills() {
           Technical Skills
         </h2>
 
-
         <div className="grid md:grid-cols-2 gap-8">
 
           {skillGroups.map((group) => (
@@ -101,13 +94,13 @@ function Skills() {
             <div
               key={group.title}
               className="
-              bg-slate-900
-              p-8
-              rounded-2xl
-              border
-              border-slate-700
-              hover:border-cyan-400
-              transition
+                bg-slate-900
+                p-8
+                rounded-2xl
+                border
+                border-slate-700
+                hover:border-cyan-400
+                transition
               "
             >
 
@@ -123,7 +116,6 @@ function Skills() {
 
               </div>
 
-
               <div className="flex flex-wrap gap-3">
 
                 {group.skills.map((skill) => (
@@ -131,16 +123,16 @@ function Skills() {
                   <span
                     key={skill}
                     className="
-                    px-4
-                    py-2
-                    rounded-full
-                    bg-cyan-500/10
-                    text-cyan-300
-                    border
-                    border-cyan-400/30
-                    hover:bg-cyan-500
-                    hover:text-black
-                    transition
+                      px-4
+                      py-2
+                      rounded-full
+                      bg-cyan-500/10
+                      text-cyan-300
+                      border
+                      border-cyan-400/30
+                      hover:bg-cyan-500
+                      hover:text-black
+                      transition
                     "
                   >
                     {skill}
@@ -159,7 +151,7 @@ function Skills() {
       </div>
 
     </section>
-  )
+  );
 }
 
-export default Skills
+export default Skills;

@@ -1,111 +1,126 @@
+import { motion } from "framer-motion";
+
 function Experience() {
-
-  const experiences = [
-    {
-      role: "Artificial Intelligence Operations Engineer Intern",
-      company: "Al-Nafi E-Learning Pvt. Ltd.",
-      period: "July 2024 - July 2025 | Remote",
-
-      description:
-        "Completed an intensive hands-on AI Operations training program focused on AI-driven monitoring, machine learning, cloud-native technologies, automation, and modern DevOps practices.",
-
-      skills: [
-        "Artificial Intelligence",
-        "AIOps",
-        "Machine Learning",
-        "MLOps",
-        "AWS",
-        "Kubernetes",
-        "Docker",
-        "OpenShift",
-        "Linux",
-      ],
-    },
-
-    {
-      role: "AI Operations & Cloud Infrastructure Training",
-      company: "Al-Nafi Cloud Platform",
-
-      period: "July 2024 - July 2025",
-
-      description:
-        "Developed practical experience in container orchestration, machine learning pipelines, infrastructure automation, monitoring systems, and cloud-native environments.",
-
-      skills: [
-        "Python",
-        "Bash",
-        "CI/CD",
-        "Prometheus",
-        "Grafana",
-        "ELK Stack",
-        "Splunk",
-        "Ansible",
-      ],
-    },
+  const responsibilities = [
+    "Designed AI-driven monitoring systems to proactively identify and resolve issues across multicloud and hybrid environments.",
+    "Implemented machine learning algorithms for system-performance prediction and real-time anomaly detection.",
+    "Optimized event-management workflows by automating incident identification and response to reduce manual intervention.",
+    "Collaborated with DevOps teams to integrate AI-based tools into CI/CD pipelines for enhanced monitoring and feedback loops.",
+    "Configured and maintained AIOps platforms including Moogsoft, BigPanda, and Splunk for incident management and operational monitoring.",
+    "Developed and refined predictive models using historical data to forecast system failures and performance degradation.",
+    "Automated incident triage and remediation workflows using AI-driven approaches to improve mean time to resolution (MTTR).",
+    "Created dashboards and reporting systems for real-time visibility into system health and alerting.",
+    "Implemented machine-learning-based root cause analysis (RCA) capabilities to support faster problem resolution.",
+    "Integrated monitoring tools with AIOps solutions to collect and correlate logs, metrics, and traces for comprehensive observability.",
+    "Applied anomaly detection and pattern recognition techniques to support security monitoring and threat identification.",
+    "Worked with large volumes of telemetry data while considering model performance, scalability, and latency.",
+    "Applied data governance and compliance considerations when deploying AI solutions in monitoring and operational environments.",
+    "Worked with cross-functional teams on AI-driven infrastructure, network, and application-performance monitoring solutions.",
+    "Tested and validated AI models for accuracy and reliability in identifying and classifying operational events.",
+    "Improved alerting systems by reducing monitoring noise and creating more relevant and actionable alerts.",
+    "Contributed to AI-based real-time monitoring, fault detection, and performance optimization initiatives.",
+    "Maintained and updated machine learning models through retraining as operational environments and service configurations changed.",
+    "Applied industry best practices and kept up with developments in AIOps and artificial intelligence.",
+    "Contributed to incident-response initiatives by using AI-driven monitoring to detect, classify, and prioritize critical operational issues.",
   ];
 
+  const technologies = [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "AIOps",
+    "Moogsoft",
+    "BigPanda",
+    "Splunk",
+    "Predictive Analytics",
+    "Anomaly Detection",
+    "Root Cause Analysis",
+    "Observability",
+    "CI/CD",
+    "Incident Management",
+    "Infrastructure Monitoring",
+    "Telemetry Analysis",
+  ];
 
   return (
-    <section id="experience" className="py-20 px-6 bg-slate-950">
-
+    <motion.section
+      id="experience"
+      className="py-20 px-6 bg-slate-900"
+      initial={{ opacity: 0, y: 40 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.8 }}
+    >
       <div className="max-w-6xl mx-auto">
 
         <h2 className="text-4xl font-bold text-cyan-400 text-center mb-12">
-          Experience
+          Professional Experience
         </h2>
 
+        <div className="bg-slate-950 p-8 rounded-2xl border border-cyan-400/30">
 
-        <div className="space-y-8">
+          <div className="flex flex-col md:flex-row md:justify-between md:items-start gap-4">
 
-          {experiences.map((experience) => (
+            <div>
+              <h3 className="text-2xl font-bold text-white">
+                Artificial Intelligence Operations
+              </h3>
 
-            <div
-              key={experience.role}
-              className="
-              bg-slate-900
-              p-8
-              rounded-2xl
-              border
-              border-slate-700
-              hover:border-cyan-400
-              transition
-              "
-            >
-
-              <div className="flex flex-col md:flex-row md:justify-between">
-
-                <div>
-
-                  <h3 className="text-2xl font-bold text-white">
-                    {experience.role}
-                  </h3>
-
-                  <p className="text-cyan-400 mt-2">
-                    {experience.company}
-                  </p>
-
-                </div>
-
-
-                <p className="text-gray-400 mt-3 md:mt-0">
-                  {experience.period}
-                </p>
-
-              </div>
-
-
-              <p className="text-gray-300 mt-6 leading-relaxed">
-                {experience.description}
+              <p className="text-cyan-400 mt-2 text-lg">
+                Al-Nafi E-Learning Pvt. Ltd.
               </p>
 
+              <p className="text-gray-400 mt-1">
+                Remote
+              </p>
+            </div>
 
-              <div className="flex flex-wrap gap-3 mt-6">
+            <span className="text-gray-400">
+              July 2024 – July 2025
+            </span>
 
-                {experience.skills.map((skill) => (
+          </div>
 
-                  <span
-                    key={skill}
-                    className="
+          <p className="text-gray-300 mt-6 leading-relaxed">
+            Worked on AI-driven IT operations, intelligent monitoring,
+            machine learning-based anomaly detection, predictive analytics,
+            incident management, observability, and automation across
+            multicloud and hybrid environments.
+          </p>
+
+          <div className="mt-8">
+
+            <h4 className="text-xl font-semibold text-white mb-4">
+              Professional Responsibilities
+            </h4>
+
+            <ul className="space-y-3 text-gray-300">
+
+              {responsibilities.map((responsibility) => (
+                <li
+                  key={responsibility}
+                  className="leading-relaxed"
+                >
+                  <span className="text-cyan-400 mr-2">✓</span>
+                  {responsibility}
+                </li>
+              ))}
+
+            </ul>
+
+          </div>
+
+          <div className="mt-8">
+
+            <h4 className="text-xl font-semibold text-white mb-4">
+              Technologies & Areas
+            </h4>
+
+            <div className="flex flex-wrap gap-3">
+
+              {technologies.map((technology) => (
+                <span
+                  key={technology}
+                  className="
                     px-4
                     py-2
                     rounded-full
@@ -113,25 +128,21 @@ function Experience() {
                     text-cyan-300
                     border
                     border-cyan-400/30
-                    "
-                  >
-                    {skill}
-                  </span>
-
-                ))}
-
-              </div>
+                  "
+                >
+                  {technology}
+                </span>
+              ))}
 
             </div>
 
-          ))}
+          </div>
 
         </div>
 
       </div>
-
-    </section>
-  )
+    </motion.section>
+  );
 }
 
-export default Experience
+export default Experience;

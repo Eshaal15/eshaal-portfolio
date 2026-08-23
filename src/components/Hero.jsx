@@ -28,27 +28,69 @@ function Hero() {
           </h2>
 
           <p className="mt-8 text-gray-300 leading-8 text-lg">
-            I build AI-powered cloud monitoring systems,
-            machine learning solutions, intelligent automation,
-            and scalable cloud-native applications.
+            I build intelligent infrastructure monitoring systems,
+            machine learning solutions, and cloud-native applications
+            that combine AI, automation, and observability.
           </p>
 
           <div className="flex flex-wrap gap-4 mt-10">
+
+            {/* View My Work */}
+
+            <a
+              href="#projects"
+              className="
+                bg-cyan-500
+                hover:bg-cyan-400
+                text-black
+                px-7
+                py-3
+                rounded-lg
+                font-semibold
+                transition
+              "
+            >
+              View My Work
+            </a>
+
+            {/* GitHub */}
 
             <a
               href="https://github.com/Eshaal15"
               target="_blank"
               rel="noreferrer"
-              className="bg-cyan-500 hover:bg-cyan-400 text-black px-7 py-3 rounded-lg font-semibold transition"
+              className="
+                border
+                border-cyan-400
+                text-cyan-300
+                hover:bg-cyan-500
+                hover:text-black
+                px-7
+                py-3
+                rounded-lg
+                transition
+              "
             >
               GitHub
             </a>
+
+            {/* LinkedIn */}
 
             <a
               href="https://www.linkedin.com/in/eshaalkhan-ai"
               target="_blank"
               rel="noreferrer"
-              className="border border-cyan-400 hover:bg-cyan-500 hover:text-black px-7 py-3 rounded-lg transition"
+              className="
+                border
+                border-slate-600
+                text-gray-300
+                hover:border-cyan-400
+                hover:text-cyan-400
+                px-7
+                py-3
+                rounded-lg
+                transition
+              "
             >
               LinkedIn
             </a>
@@ -69,7 +111,17 @@ function Hero() {
           <img
             src={profile}
             alt="Eshaal Khan"
-            className="w-80 h-80 rounded-full object-cover object-[center_20%] border-4 border-cyan-400 shadow-2xl shadow-cyan-500/30"
+            className="
+              w-80
+              h-80
+              rounded-full
+              object-cover
+              object-[center_20%]
+              border-4
+              border-cyan-400
+              shadow-2xl
+              shadow-cyan-500/30
+            "
           />
 
         </motion.div>

@@ -18,22 +18,24 @@ function About() {
 
         <p className="text-gray-300 text-lg leading-relaxed">
           I am an AI & AIOps Engineer focused on building intelligent systems
-          that combine Artificial Intelligence, Machine Learning, Cloud
-          Computing, and DevOps practices to improve infrastructure monitoring,
-          automation, and reliability.
+          that combine Artificial Intelligence, Machine Learning, cloud
+          infrastructure, and automation to improve monitoring, reliability,
+          and operational efficiency.
         </p>
 
         <p className="text-gray-300 text-lg leading-relaxed mt-6">
-          I have hands-on experience developing AI-driven solutions,
-          cloud-native monitoring systems, and automation workflows using
-          Python, AWS, Kubernetes, Docker, MLOps, and observability tools such
-          as Prometheus, Grafana, Elastic Stack, and Splunk.
+          My work includes developing machine learning solutions for
+          infrastructure monitoring, anomaly detection, time-series
+          prediction, incident-risk analysis, and automated remediation
+          workflows. I work primarily with Python, Scikit-learn, TensorFlow,
+          Docker, Kubernetes, Prometheus, Grafana, and the ELK Stack.
         </p>
 
         <p className="text-gray-300 text-lg leading-relaxed mt-6">
-          My focus is designing scalable AI-powered solutions, automating
-          operations, and exploring the intersection of Artificial Intelligence,
-          cloud infrastructure, and modern DevOps practices.
+          I am particularly interested in the intersection of AI and cloud
+          operations, where machine learning can be used to make monitoring
+          systems more intelligent, automate operational decisions, and build
+          more reliable infrastructure.
         </p>
 
       </div>

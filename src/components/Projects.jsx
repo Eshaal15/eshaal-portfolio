@@ -1,12 +1,10 @@
 function Projects() {
-
   const technologies = [
     "Python",
     "Machine Learning",
     "Isolation Forest",
     "LSTM",
     "Scikit-Learn",
-    "AWS",
     "Kubernetes",
     "Docker",
     "Prometheus",
@@ -15,176 +13,155 @@ function Projects() {
     "Elasticsearch",
   ];
 
-
   return (
     <section id="projects" className="py-20 px-6 bg-slate-900">
-
       <div className="max-w-6xl mx-auto">
-
 
         <h2 className="text-4xl font-bold text-cyan-400 text-center mb-12">
           Featured Projects
         </h2>
 
-
-
-        <div
-          className="
-          bg-slate-950
-          rounded-2xl
-          p-8
-          border
-          border-slate-700
-          hover:border-cyan-400
-          transition
-          "
-        >
-
+        <div className="bg-slate-950 p-8 rounded-2xl border border-slate-700">
 
           <h3 className="text-3xl font-bold text-white">
             Intelligent AIOps Monitoring System
           </h3>
 
-
           <p className="text-cyan-400 mt-3">
-            AI-driven IT operations monitoring and automated incident intelligence platform
+            AI-powered infrastructure monitoring and automated incident
+            intelligence platform
           </p>
 
-
-
+          {/* Problem */}
           <div className="mt-8">
-
-            <h4 className="text-xl font-semibold text-white mb-3">
-              Overview
+            <h4 className="text-xl font-semibold text-white">
+              Problem
             </h4>
 
-            <p className="text-gray-300 leading-relaxed">
-
-              Developed an AI-driven IT operations monitoring system using
-              machine learning models to detect anomalies and predict
-              infrastructure incidents from operational logs and metric data.
-
-              The system integrates machine learning with cloud-native
-              monitoring technologies to improve observability, incident
-              detection, and automated response capabilities.
-
+            <p className="text-gray-300 mt-3 leading-relaxed">
+              Traditional monitoring systems generate large volumes of alerts,
+              making it difficult to identify critical incidents quickly and
+              reduce operational downtime.
             </p>
-
           </div>
 
-
-
-
+          {/* Solution */}
           <div className="mt-8">
-
-            <h4 className="text-xl font-semibold text-white mb-3">
-              Key Features
+            <h4 className="text-xl font-semibold text-white">
+              Solution
             </h4>
 
+            <p className="text-gray-300 mt-3 leading-relaxed">
+              Developed an AI-driven AIOps monitoring system that uses machine
+              learning models to analyze infrastructure metrics, detect
+              abnormal behavior, estimate incident risk, and support automated
+              remediation workflows.
+            </p>
+          </div>
 
-            <ul className="text-gray-300 space-y-3">
+          {/* Technical Implementation */}
+          <div className="mt-8">
+            <h4 className="text-xl font-semibold text-white">
+              Technical Implementation
+            </h4>
 
+            <ul className="text-gray-300 mt-3 space-y-3">
               <li>
-                ✓ Machine learning based anomaly detection using Isolation Forest
+                ✓ Implemented anomaly detection using Isolation Forest
               </li>
 
               <li>
-                ✓ Predictive incident analysis using LSTM models
+                ✓ Developed infrastructure time-series prediction using LSTM
               </li>
 
               <li>
-                ✓ Log and metric analysis through ELK Stack and Prometheus
+                ✓ Integrated Prometheus metrics and ELK Stack logging
               </li>
 
               <li>
-                ✓ Kubernetes-based cloud deployment environment
+                ✓ Deployed the monitoring stack using Docker and Docker Compose
               </li>
 
               <li>
-                ✓ Automated remediation workflows for operational issues
+                ✓ Packaged the AIOps application for Kubernetes deployment
               </li>
 
               <li>
-                ✓ Real-time monitoring dashboards using Grafana
+                ✓ Created Grafana dashboards for operational visibility
               </li>
 
+              <li>
+                ✓ Implemented a DRY_RUN remediation decision layer
+              </li>
             </ul>
-
           </div>
 
-
-
-
+          {/* Technology Stack */}
           <div className="mt-8">
-
             <h4 className="text-xl font-semibold text-white mb-4">
-              Technologies Used
+              Technology Stack
             </h4>
-
 
             <div className="flex flex-wrap gap-3">
-
               {technologies.map((tech) => (
-
                 <span
                   key={tech}
                   className="
-                  px-4
-                  py-2
-                  rounded-full
-                  bg-cyan-500/10
-                  text-cyan-300
-                  border
-                  border-cyan-400/30
+                    px-4
+                    py-2
+                    rounded-full
+                    bg-cyan-500/10
+                    text-cyan-300
+                    border
+                    border-cyan-400/30
                   "
                 >
                   {tech}
                 </span>
-
               ))}
-
             </div>
-
-
           </div>
 
+          {/* Outcome */}
+          <div className="mt-8">
+            <h4 className="text-xl font-semibold text-white">
+              Outcome
+            </h4>
 
+            <p className="text-gray-300 mt-3 leading-relaxed">
+              Created an end-to-end AI-powered monitoring workflow capable of
+              generating infrastructure metrics, detecting anomalies,
+              estimating incident risk, and producing automated remediation
+              decisions while providing observability through Prometheus,
+              Grafana, and the ELK Stack.
+            </p>
+          </div>
 
-
-          <div className="mt-10">
-
-            <a
-              href="https://github.com/Eshaal15"
-              target="_blank"
-              rel="noreferrer"
-              className="
-              bg-cyan-500
-              text-black
+          {/* GitHub Button */}
+          <a
+            href="https://github.com/Eshaal15/aiops-monitoring-system"
+            target="_blank"
+            rel="noreferrer"
+            className="
+              inline-block
+              mt-10
               px-6
               py-3
+              bg-cyan-500
+              text-black
               rounded-lg
               font-semibold
               hover:bg-cyan-400
               transition
-              "
-            >
-              View GitHub
-            </a>
-
-
-          </div>
-
-
+            "
+          >
+            View GitHub
+          </a>
 
         </div>
-
-
       </div>
-
-
     </section>
-  )
+  );
 }
 
-
-export default Projects
+export default Projects;
