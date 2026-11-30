@@ -28,8 +28,8 @@ function Projects() {
           </h3>
 
           <p className="text-cyan-400 mt-3">
-            AI-powered infrastructure monitoring and automated incident
-            intelligence platform
+            A personal AIOps learning project combining machine learning,
+            observability and container deployment
           </p>
 
           {/* Problem */}
@@ -40,8 +40,8 @@ function Projects() {
 
             <p className="text-gray-300 mt-3 leading-relaxed">
               Traditional monitoring systems generate large volumes of alerts,
-              making it difficult to identify critical incidents quickly and
-              reduce operational downtime.
+              making it hard to identify critical incidents quickly. I wanted
+              to learn how machine learning can help prioritise them.
             </p>
           </div>
 
@@ -52,10 +52,10 @@ function Projects() {
             </h4>
 
             <p className="text-gray-300 mt-3 leading-relaxed">
-              Developed an AI-driven AIOps monitoring system that uses machine
-              learning models to analyze infrastructure metrics, detect
-              abnormal behavior, estimate incident risk, and support automated
-              remediation workflows.
+              Built an AIOps pipeline that uses machine learning models to
+              analyse simulated infrastructure metrics, detect abnormal
+              behaviour, estimate incident risk and recommend remediation
+              actions.
             </p>
           </div>
 
@@ -67,31 +67,32 @@ function Projects() {
 
             <ul className="text-gray-300 mt-3 space-y-3">
               <li>
-                ✓ Implemented anomaly detection using Isolation Forest
+                ✓ Anomaly detection using Isolation Forest
               </li>
 
               <li>
-                ✓ Developed infrastructure time-series prediction using LSTM
+                ✓ Infrastructure time-series prediction using an LSTM model
               </li>
 
               <li>
-                ✓ Integrated Prometheus metrics and ELK Stack logging
+                ✓ Prometheus metrics and ELK Stack logging
               </li>
 
               <li>
-                ✓ Deployed the monitoring stack using Docker and Docker Compose
+                ✓ Monitoring stack deployed with Docker and Docker Compose
               </li>
 
               <li>
-                ✓ Packaged the AIOps application for Kubernetes deployment
+                ✓ Application packaged for Kubernetes deployment
               </li>
 
               <li>
-                ✓ Created Grafana dashboards for operational visibility
+                ✓ Grafana dashboards for operational visibility
               </li>
 
               <li>
-                ✓ Implemented a DRY_RUN remediation decision layer
+                ✓ A DRY_RUN remediation decision layer that records
+                recommended actions without changing any real systems
               </li>
             </ul>
           </div>
@@ -129,11 +130,23 @@ function Projects() {
             </h4>
 
             <p className="text-gray-300 mt-3 leading-relaxed">
-              Created an end-to-end AI-powered monitoring workflow capable of
-              generating infrastructure metrics, detecting anomalies,
-              estimating incident risk, and producing automated remediation
-              decisions while providing observability through Prometheus,
-              Grafana, and the ELK Stack.
+              A working end-to-end workflow that generates simulated
+              infrastructure metrics, detects anomalies, estimates incident
+              risk and records remediation decisions, with observability
+              through Prometheus, Grafana and the ELK Stack.
+            </p>
+          </div>
+
+          {/* Limitations */}
+          <div className="mt-8">
+            <h4 className="text-xl font-semibold text-white">
+              Limitations
+            </h4>
+
+            <p className="text-gray-300 mt-3 leading-relaxed">
+              The project uses simulated data and a heuristic risk weighting,
+              and it was built with AI-assisted guidance. It is a learning
+              project and is not production-ready.
             </p>
           </div>
 
