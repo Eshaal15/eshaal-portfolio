@@ -9,11 +9,11 @@ function Footer() {
         </h3>
 
         <p className="text-cyan-400 mt-2">
-          AI & AIOps Engineer
+          Junior DevOps Engineer | AIOps
         </p>
 
         <p className="text-gray-400 mt-4">
-          Artificial Intelligence • Machine Learning • AIOps • Cloud • DevOps
+          Linux • Docker • Kubernetes • Python • Monitoring
         </p>
 
         <div className="flex justify-center gap-6 mt-6">
