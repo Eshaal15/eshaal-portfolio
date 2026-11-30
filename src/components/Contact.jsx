@@ -12,8 +12,9 @@ function Contact() {
 
 
         <p className="text-gray-300 text-lg mb-10">
-          Interested in AI, AIOps, Machine Learning, or Cloud Engineering?
-          Feel free to connect with me.
+          I'm looking for an entry-level remote role in DevOps, Linux or
+          cloud support, QA automation or Python automation. If you're
+          hiring or know of an opening, I'd love to hear from you.
         </p>
 
 
