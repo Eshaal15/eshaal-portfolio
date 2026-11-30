@@ -24,13 +24,14 @@ function Hero() {
           </h1>
 
           <h2 className="text-3xl mt-5 text-cyan-400">
-            AI & AIOps Engineer
+            Junior DevOps Engineer | AIOps
           </h2>
 
           <p className="mt-8 text-gray-300 leading-8 text-lg">
-            I build intelligent infrastructure monitoring systems,
-            machine learning solutions, and cloud-native applications
-            that combine AI, automation, and observability.
+            I'm a junior DevOps and AIOps candidate with hands-on training
+            in Linux, Python, Docker, Kubernetes and monitoring. I built an
+            AIOps monitoring project and I'm looking for an entry-level
+            remote role.
           </p>
 
           <div className="flex flex-wrap gap-4 mt-10">
