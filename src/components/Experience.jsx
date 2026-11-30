@@ -1,44 +1,31 @@
 import { motion } from "framer-motion";
 
 function Experience() {
-  const responsibilities = [
-    "Designed AI-driven monitoring systems to proactively identify and resolve issues across multicloud and hybrid environments.",
-    "Implemented machine learning algorithms for system-performance prediction and real-time anomaly detection.",
-    "Optimized event-management workflows by automating incident identification and response to reduce manual intervention.",
-    "Collaborated with DevOps teams to integrate AI-based tools into CI/CD pipelines for enhanced monitoring and feedback loops.",
-    "Configured and maintained AIOps platforms including Moogsoft, BigPanda, and Splunk for incident management and operational monitoring.",
-    "Developed and refined predictive models using historical data to forecast system failures and performance degradation.",
-    "Automated incident triage and remediation workflows using AI-driven approaches to improve mean time to resolution (MTTR).",
-    "Created dashboards and reporting systems for real-time visibility into system health and alerting.",
-    "Implemented machine-learning-based root cause analysis (RCA) capabilities to support faster problem resolution.",
-    "Integrated monitoring tools with AIOps solutions to collect and correlate logs, metrics, and traces for comprehensive observability.",
-    "Applied anomaly detection and pattern recognition techniques to support security monitoring and threat identification.",
-    "Worked with large volumes of telemetry data while considering model performance, scalability, and latency.",
-    "Applied data governance and compliance considerations when deploying AI solutions in monitoring and operational environments.",
-    "Worked with cross-functional teams on AI-driven infrastructure, network, and application-performance monitoring solutions.",
-    "Tested and validated AI models for accuracy and reliability in identifying and classifying operational events.",
-    "Improved alerting systems by reducing monitoring noise and creating more relevant and actionable alerts.",
-    "Contributed to AI-based real-time monitoring, fault detection, and performance optimization initiatives.",
-    "Maintained and updated machine learning models through retraining as operational environments and service configurations changed.",
-    "Applied industry best practices and kept up with developments in AIOps and artificial intelligence.",
-    "Contributed to incident-response initiatives by using AI-driven monitoring to detect, classify, and prioritize critical operational issues.",
+  const highlights = [
+    "Deployed containerized applications with Docker, Docker Compose, Kubernetes and Red Hat OpenShift in lab environments.",
+    "Built data-cleaning and machine learning pipelines in Python using pandas, NumPy and scikit-learn.",
+    "Practiced Linux administration: users and permissions, SELinux, LVM, SSH, systemd, cron and log analysis.",
+    "Wrote Python and Bash scripts to automate file handling, log parsing and system tasks.",
+    "Set up monitoring and observability with Prometheus, Grafana and the ELK Stack.",
+    "Worked through hands-on labs in CI/CD, Ansible and Terraform.",
+    "Performance was assessed through automated lab reports on the Al Nafi Cloud Platform, with typical scores of 75–90% according to the provider's letter.",
   ];
 
   const technologies = [
-    "Artificial Intelligence",
-    "Machine Learning",
-    "AIOps",
-    "Moogsoft",
-    "BigPanda",
-    "Splunk",
-    "Predictive Analytics",
-    "Anomaly Detection",
-    "Root Cause Analysis",
-    "Observability",
+    "Linux",
+    "Python",
+    "Bash",
+    "Docker",
+    "Kubernetes",
+    "OpenShift",
+    "Ansible",
+    "Terraform",
+    "Git",
     "CI/CD",
-    "Incident Management",
-    "Infrastructure Monitoring",
-    "Telemetry Analysis",
+    "Prometheus",
+    "Grafana",
+    "ELK Stack",
+    "scikit-learn",
   ];
 
   return (
@@ -53,7 +40,7 @@ function Experience() {
       <div className="max-w-6xl mx-auto">
 
         <h2 className="text-4xl font-bold text-cyan-400 text-center mb-12">
-          Professional Experience
+          Training Experience
         </h2>
 
         <div className="bg-slate-950 p-8 rounded-2xl border border-cyan-400/30">
@@ -62,15 +49,15 @@ function Experience() {
 
             <div>
               <h3 className="text-2xl font-bold text-white">
-                Artificial Intelligence Operations
+                Training Intern (Job Training Program)
               </h3>
 
               <p className="text-cyan-400 mt-2 text-lg">
-                Al-Nafi E-Learning Pvt. Ltd.
+                Al Nafi International College
               </p>
 
               <p className="text-gray-400 mt-1">
-                Remote
+                Remote · Internship
               </p>
             </div>
 
@@ -81,27 +68,27 @@ function Experience() {
           </div>
 
           <p className="text-gray-300 mt-6 leading-relaxed">
-            Worked on AI-driven IT operations, intelligent monitoring,
-            machine learning-based anomaly detection, predictive analytics,
-            incident management, observability, and automation across
-            multicloud and hybrid environments.
+            Completed a lab-based job training program on the Al Nafi Cloud
+            Platform, a simulated IT infrastructure environment, as part of a
+            Diploma in Artificial Intelligence Operations (AIOps). An
+            internship experience letter is available on request.
           </p>
 
           <div className="mt-8">
 
             <h4 className="text-xl font-semibold text-white mb-4">
-              Professional Responsibilities
+              What I Practiced
             </h4>
 
             <ul className="space-y-3 text-gray-300">
 
-              {responsibilities.map((responsibility) => (
+              {highlights.map((highlight) => (
                 <li
-                  key={responsibility}
+                  key={highlight}
                   className="leading-relaxed"
                 >
                   <span className="text-cyan-400 mr-2">✓</span>
-                  {responsibility}
+                  {highlight}
                 </li>
               ))}
 
@@ -112,7 +99,7 @@ function Experience() {
           <div className="mt-8">
 
             <h4 className="text-xl font-semibold text-white mb-4">
-              Technologies & Areas
+              Technologies
             </h4>
 
             <div className="flex flex-wrap gap-3">
