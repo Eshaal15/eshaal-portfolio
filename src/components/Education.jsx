@@ -2,6 +2,11 @@ function Education() {
 
   const education = [
     {
+      title: "Diploma in Artificial Intelligence Operations (AIOps), EduQual Level 6",
+      institution: "Al Nafi International College",
+      period: "July 2024 - December 2025",
+    },
+    {
       title: "International Advanced Subsidiary (IAS)",
       period: "January 2025 - May 2025",
     },
@@ -43,6 +48,11 @@ function Education() {
                 {item.title}
               </h3>
 
+              {item.institution && (
+                <p className="text-gray-300 mt-3">
+                  {item.institution}
+                </p>
+              )}
 
               <p className="text-cyan-400 mt-3">
                 {item.period}
